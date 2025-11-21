@@ -1,0 +1,1982 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana Silva Santos",
+    "foto": "https://i.pravatar.cc/150?img=1",
+    "cargo": "Engenheira de Software Sênior",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Tecnologia",
+    "tecnologias": ["Python", "AWS", "React", "Docker", "Kubernetes", "Node.js"],
+    "experiencias": [
+      {
+        "empresa": "TechCorp Solutions",
+        "cargo": "Engenheira de Software Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Liderança de equipe de desenvolvimento, arquitetura de sistemas escaláveis em nuvem"
+      },
+      {
+        "empresa": "StartupXYZ",
+        "cargo": "Desenvolvedora Full Stack",
+        "periodo": "2018 - 2020",
+        "descricao": "Desenvolvimento de aplicações web e mobile"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "USP - Universidade de São Paulo",
+        "curso": "Ciência da Computação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Liderança", "Comunicação", "Trabalho em equipe", "Resolução de problemas"],
+    "hobbies": ["Leitura", "Yoga", "Viagens", "Fotografia"]
+  },
+  {
+    "id": 2,
+    "nome": "Carlos Eduardo Oliveira",
+    "foto": "https://i.pravatar.cc/150?img=12",
+    "cargo": "Designer de Produto",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Design",
+    "tecnologias": ["Figma", "Adobe XD", "Sketch", "InVision", "Principle", "After Effects"],
+    "experiencias": [
+      {
+        "empresa": "DesignStudio Pro",
+        "cargo": "Designer de Produto Sênior",
+        "periodo": "2019 - Presente",
+        "descricao": "Design de produtos digitais, pesquisa de usuário, prototipagem"
+      },
+      {
+        "empresa": "Agencia Digital",
+        "cargo": "UI/UX Designer",
+        "periodo": "2017 - 2019",
+        "descricao": "Criação de interfaces para web e mobile"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "PUC-Rio",
+        "curso": "Design Gráfico",
+        "ano": "2017"
+      }
+    ],
+    "softSkills": ["Criatividade", "Empatia", "Visão estratégica", "Comunicação visual"],
+    "hobbies": ["Arte digital", "Ciclismo", "Cinema", "Música"]
+  },
+  {
+    "id": 3,
+    "nome": "Mariana Costa Silva",
+    "foto": "https://i.pravatar.cc/150?img=47",
+    "cargo": "Gerente de Marketing Digital",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "area": "Marketing",
+    "tecnologias": ["Google Analytics", "Facebook Ads", "SEO", "HubSpot", "Mailchimp", "Canva"],
+    "experiencias": [
+      {
+        "empresa": "Marketing Solutions",
+        "cargo": "Gerente de Marketing Digital",
+        "periodo": "2021 - Presente",
+        "descricao": "Estratégia de marketing digital, gestão de campanhas, análise de resultados"
+      },
+      {
+        "empresa": "E-commerce Plus",
+        "cargo": "Analista de Marketing",
+        "periodo": "2019 - 2021",
+        "descricao": "Gestão de mídias sociais e campanhas de performance"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Publicidade e Propaganda",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Estratégia", "Analítica", "Comunicação", "Gestão de projetos"],
+    "hobbies": ["Blogging", "Culinária", "Dança", "Podcasts"]
+  },
+  {
+    "id": 4,
+    "nome": "Rafael Mendes Costa",
+    "foto": "https://i.pravatar.cc/150?img=32",
+    "cargo": "Analista de Dados",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "area": "Dados",
+    "tecnologias": ["Python", "SQL", "Tableau", "Power BI", "R", "Spark"],
+    "experiencias": [
+      {
+        "empresa": "Data Insights",
+        "cargo": "Analista de Dados Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Análise de grandes volumes de dados, criação de dashboards, insights estratégicos"
+      },
+      {
+        "empresa": "Consultoria Analytics",
+        "cargo": "Analista Júnior",
+        "periodo": "2018 - 2020",
+        "descricao": "Análise de dados e relatórios para clientes"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFPR",
+        "curso": "Estatística",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Pensamento analítico", "Atenção aos detalhes", "Comunicação de dados", "Curiosidade"],
+    "hobbies": ["Data science pessoal", "Xadrez", "Corrida", "Livros de ficção científica"]
+  },
+  {
+    "id": 5,
+    "nome": "Juliana Ferreira Santos",
+    "foto": "https://i.pravatar.cc/150?img=20",
+    "cargo": "Arquiteta de Soluções",
+    "cidade": "Porto Alegre",
+    "estado": "RS",
+    "area": "Tecnologia",
+    "tecnologias": ["Java", "Spring Boot", "Microservices", "MongoDB", "Kafka", "Azure"],
+    "experiencias": [
+      {
+        "empresa": "CloudTech",
+        "cargo": "Arquiteta de Soluções",
+        "periodo": "2019 - Presente",
+        "descricao": "Arquitetura de sistemas distribuídos, migração para cloud, consultoria técnica"
+      },
+      {
+        "empresa": "Software House",
+        "cargo": "Desenvolvedora Backend",
+        "periodo": "2016 - 2019",
+        "descricao": "Desenvolvimento de APIs e sistemas backend"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFRGS",
+        "curso": "Engenharia de Software",
+        "ano": "2016"
+      }
+    ],
+    "softSkills": ["Visão arquitetural", "Resolução de problemas complexos", "Mentoria", "Comunicação técnica"],
+    "hobbies": ["Leitura técnica", "Hiking", "Fotografia", "Café especial"]
+  },
+  {
+    "id": 6,
+    "nome": "Thiago Almeida Costa",
+    "foto": "https://i.pravatar.cc/150?img=15",
+    "cargo": "Product Manager",
+    "cidade": "Brasília",
+    "estado": "DF",
+    "area": "Produto",
+    "tecnologias": ["Jira", "Confluence", "Figma", "Mixpanel", "Amplitude", "SQL"],
+    "experiencias": [
+      {
+        "empresa": "ProductTech",
+        "cargo": "Product Manager",
+        "periodo": "2021 - Presente",
+        "descricao": "Gestão de produto, roadmap, análise de métricas, trabalho com equipes multidisciplinares"
+      },
+      {
+        "empresa": "StartupGrowth",
+        "cargo": "Product Owner",
+        "periodo": "2019 - 2021",
+        "descricao": "Definição de features, priorização de backlog, validação de hipóteses"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UnB",
+        "curso": "Administração",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Visão de produto", "Stakeholder management", "Data-driven", "Empatia com usuários"],
+    "hobbies": ["Produtos digitais", "Podcasts de negócios", "Tênis", "Gastronomia"]
+  },
+  {
+    "id": 7,
+    "nome": "Beatriz Rodrigues Silva",
+    "foto": "https://i.pravatar.cc/150?img=28",
+    "cargo": "Desenvolvedora Mobile",
+    "cidade": "Florianópolis",
+    "estado": "SC",
+    "area": "Tecnologia",
+    "tecnologias": ["React Native", "Flutter", "Swift", "Kotlin", "Firebase", "GraphQL"],
+    "experiencias": [
+      {
+        "empresa": "MobileFirst",
+        "cargo": "Desenvolvedora Mobile Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Desenvolvimento de apps nativos e híbridos, arquitetura mobile"
+      },
+      {
+        "empresa": "App Solutions",
+        "cargo": "Desenvolvedora Mobile",
+        "periodo": "2018 - 2020",
+        "descricao": "Desenvolvimento de aplicativos iOS e Android"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFSC",
+        "curso": "Sistemas de Informação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Resolução de problemas", "Adaptabilidade", "Atenção ao UX", "Trabalho colaborativo"],
+    "hobbies": ["Surf", "Festivais de música", "Desenvolvimento pessoal", "Comunidade tech"]
+  },
+  {
+    "id": 8,
+    "nome": "Lucas Barbosa Santos",
+    "foto": "https://i.pravatar.cc/150?img=8",
+    "cargo": "Especialista em Segurança da Informação",
+    "cidade": "Recife",
+    "estado": "PE",
+    "area": "Segurança",
+    "tecnologias": ["Kali Linux", "Wireshark", "Burp Suite", "OWASP", "SIEM", "Python"],
+    "experiencias": [
+      {
+        "empresa": "SecureNet",
+        "cargo": "Especialista em Segurança",
+        "periodo": "2019 - Presente",
+        "descricao": "Análise de vulnerabilidades, testes de penetração, auditoria de segurança"
+      },
+      {
+        "empresa": "CyberDefense",
+        "cargo": "Analista de Segurança",
+        "periodo": "2017 - 2019",
+        "descricao": "Monitoramento de ameaças, resposta a incidentes"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFPE",
+        "curso": "Ciência da Computação",
+        "ano": "2017"
+      }
+    ],
+    "softSkills": ["Pensamento crítico", "Ética", "Comunicação técnica", "Análise de riscos"],
+    "hobbies": ["CTF competitions", "Hacking ético", "Leitura de segurança", "Vôlei de praia"]
+  },
+  {
+    "id": 9,
+    "nome": "Fernanda Lima Costa",
+    "foto": "https://i.pravatar.cc/150?img=9",
+    "cargo": "Gerente de Recursos Humanos",
+    "cidade": "Salvador",
+    "estado": "BA",
+    "area": "RH",
+    "tecnologias": ["Workday", "LinkedIn Recruiter", "SAP HR", "Slack", "Trello", "Zoom"],
+    "experiencias": [
+      {
+        "empresa": "PeopleFirst",
+        "cargo": "Gerente de RH",
+        "periodo": "2020 - Presente",
+        "descricao": "Gestão de pessoas, recrutamento, desenvolvimento organizacional"
+      },
+      {
+        "empresa": "HR Solutions",
+        "cargo": "Analista de RH",
+        "periodo": "2018 - 2020",
+        "descricao": "Recrutamento e seleção, onboarding, relacionamento com colaboradores"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFBA",
+        "curso": "Psicologia",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Liderança", "Empatia", "Comunicação", "Gestão de pessoas"],
+    "hobbies": ["Yoga", "Leitura de psicologia", "Praia", "Voluntariado"]
+  },
+  {
+    "id": 10,
+    "nome": "Pedro Henrique Souza",
+    "foto": "https://i.pravatar.cc/150?img=10",
+    "cargo": "Consultor de Inovação",
+    "cidade": "Campinas",
+    "estado": "SP",
+    "area": "Inovação",
+    "tecnologias": ["Design Thinking", "Lean Startup", "Agile", "Miro", "Notion", "Power BI"],
+    "experiencias": [
+      {
+        "empresa": "Innovation Lab",
+        "cargo": "Consultor de Inovação",
+        "periodo": "2021 - Presente",
+        "descricao": "Consultoria em inovação, design thinking, transformação digital"
+      },
+      {
+        "empresa": "Strategy Consulting",
+        "cargo": "Consultor Júnior",
+        "periodo": "2019 - 2021",
+        "descricao": "Projetos de consultoria estratégica e inovação"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "Unicamp",
+        "curso": "Engenharia de Produção",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Pensamento criativo", "Visão estratégica", "Facilitação", "Negociação"],
+    "hobbies": ["Inovação", "Palestras", "Gastronomia", "Trilhas"]
+  },
+  {
+    "id": 11,
+    "nome": "Gabriela Martins Costa",
+    "foto": "https://i.pravatar.cc/150?img=11",
+    "cargo": "DevOps Engineer",
+    "cidade": "Ribeirão Preto",
+    "estado": "SP",
+    "area": "Tecnologia",
+    "tecnologias": ["Jenkins", "GitLab CI", "Ansible", "Terraform", "Prometheus", "Grafana"],
+    "experiencias": [
+      {
+        "empresa": "CloudOps Solutions",
+        "cargo": "DevOps Engineer Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Automação de pipelines CI/CD, infraestrutura como código, monitoramento"
+      },
+      {
+        "empresa": "Tech Infrastructure",
+        "cargo": "DevOps Engineer",
+        "periodo": "2019 - 2021",
+        "descricao": "Gestão de infraestrutura cloud, automação de deployments"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UNICAMP",
+        "curso": "Engenharia de Computação",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Automação", "Resolução de problemas", "Trabalho em equipe", "Comunicação técnica"],
+    "hobbies": ["Automação doméstica", "Rock climbing", "Café", "Tecnologia"]
+  },
+  {
+    "id": 12,
+    "nome": "Roberto Santos Lima",
+    "foto": "https://i.pravatar.cc/150?img=13",
+    "cargo": "UI/UX Designer",
+    "cidade": "Juiz de Fora",
+    "estado": "MG",
+    "area": "Design",
+    "tecnologias": ["Figma", "Adobe XD", "Sketch", "Zeplin", "ProtoPie", "Illustrator"],
+    "experiencias": [
+      {
+        "empresa": "Design Agency",
+        "cargo": "UI/UX Designer Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Design de interfaces, experiência do usuário, testes de usabilidade"
+      },
+      {
+        "empresa": "Creative Studio",
+        "cargo": "UI Designer",
+        "periodo": "2018 - 2020",
+        "descricao": "Criação de interfaces visuais para web e mobile"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Design Digital",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Criatividade", "Empatia", "Atenção aos detalhes", "Colaboração"],
+    "hobbies": ["Design gráfico", "Fotografia", "Arte urbana", "Música eletrônica"]
+  },
+  {
+    "id": 13,
+    "nome": "Patricia Alves Costa",
+    "foto": "https://i.pravatar.cc/150?img=14",
+    "cargo": "Analista de Marketing de Conteúdo",
+    "cidade": "Nova Iguaçu",
+    "estado": "RJ",
+    "area": "Marketing",
+    "tecnologias": ["WordPress", "Google Analytics", "SEMrush", "Ahrefs", "Hootsuite", "Canva"],
+    "experiencias": [
+      {
+        "empresa": "Content Marketing Hub",
+        "cargo": "Analista de Marketing de Conteúdo",
+        "periodo": "2020 - Presente",
+        "descricao": "Criação de estratégia de conteúdo, SEO, gestão de blog e redes sociais"
+      },
+      {
+        "empresa": "Digital Media",
+        "cargo": "Redatora",
+        "periodo": "2018 - 2020",
+        "descricao": "Criação de conteúdo para blog, redes sociais e email marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "PUC-Rio",
+        "curso": "Jornalismo",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Criatividade", "Escrita", "SEO", "Gestão de projetos"],
+    "hobbies": ["Escrita criativa", "Leitura", "Cinema", "Viagens"]
+  },
+  {
+    "id": 14,
+    "nome": "Felipe Cunha Santos",
+    "foto": "https://i.pravatar.cc/150?img=16",
+    "cargo": "Cientista de Dados",
+    "cidade": "Ponta Grossa",
+    "estado": "PR",
+    "area": "Dados",
+    "tecnologias": ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "Pandas", "Jupyter"],
+    "experiencias": [
+      {
+        "empresa": "AI Solutions",
+        "cargo": "Cientista de Dados Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Desenvolvimento de modelos de machine learning, análise preditiva"
+      },
+      {
+        "empresa": "Data Science Lab",
+        "cargo": "Cientista de Dados",
+        "periodo": "2019 - 2021",
+        "descricao": "Análise de dados, modelagem estatística, machine learning"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFPR",
+        "curso": "Estatística",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Pensamento analítico", "Curiosidade", "Resolução de problemas", "Comunicação de dados"],
+    "hobbies": ["Machine learning pessoal", "Kaggle", "Livros técnicos", "Corrida"]
+  },
+  {
+    "id": 15,
+    "nome": "Larissa Oliveira Costa",
+    "foto": "https://i.pravatar.cc/150?img=17",
+    "cargo": "Desenvolvedora Frontend",
+    "cidade": "Novo Hamburgo",
+    "estado": "RS",
+    "area": "Tecnologia",
+    "tecnologias": ["React", "TypeScript", "Next.js", "Styled Components", "GraphQL", "Jest"],
+    "experiencias": [
+      {
+        "empresa": "Frontend Studio",
+        "cargo": "Desenvolvedora Frontend Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Desenvolvimento de interfaces web, otimização de performance, testes"
+      },
+      {
+        "empresa": "Web Solutions",
+        "cargo": "Desenvolvedora Frontend",
+        "periodo": "2018 - 2020",
+        "descricao": "Desenvolvimento de aplicações React e Vue.js"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFRGS",
+        "curso": "Sistemas de Informação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Atenção aos detalhes", "Trabalho em equipe", "Aprendizado contínuo", "Proatividade"],
+    "hobbies": ["Desenvolvimento pessoal", "Blogging técnico", "Yoga", "Séries"]
+  },
+  {
+    "id": 16,
+    "nome": "André Ribeiro Silva",
+    "foto": "https://i.pravatar.cc/150?img=18",
+    "cargo": "Scrum Master",
+    "cidade": "Sorocaba",
+    "estado": "SP",
+    "area": "Produto",
+    "tecnologias": ["Jira", "Confluence", "Miro", "Trello", "Slack", "Azure DevOps"],
+    "experiencias": [
+      {
+        "empresa": "Agile Consulting",
+        "cargo": "Scrum Master Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Facilitação de cerimônias agile, coaching de equipes, melhoria contínua"
+      },
+      {
+        "empresa": "Tech Corp",
+        "cargo": "Scrum Master",
+        "periodo": "2019 - 2021",
+        "descricao": "Gestão de equipes ágeis, remoção de impedimentos, métricas"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "USP",
+        "curso": "Administração",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Facilitação", "Comunicação", "Liderança servidora", "Resolução de conflitos"],
+    "hobbies": ["Agile", "Leitura de gestão", "Futebol", "Podcasts"]
+  },
+  {
+    "id": 17,
+    "nome": "Camila Souza Lima",
+    "foto": "https://i.pravatar.cc/150?img=19",
+    "cargo": "QA Engineer",
+    "cidade": "Itajaí",
+    "estado": "SC",
+    "area": "Tecnologia",
+    "tecnologias": ["Selenium", "Cypress", "Jest", "Postman", "Jira", "TestRail"],
+    "experiencias": [
+      {
+        "empresa": "Quality Assurance Pro",
+        "cargo": "QA Engineer Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Automação de testes, testes de API, garantia de qualidade"
+      },
+      {
+        "empresa": "Test Solutions",
+        "cargo": "Analista de QA",
+        "periodo": "2018 - 2020",
+        "descricao": "Testes manuais e automatizados, documentação de casos de teste"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFSC",
+        "curso": "Ciência da Computação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Atenção aos detalhes", "Pensamento crítico", "Organização", "Comunicação"],
+    "hobbies": ["Testes de aplicativos", "Leitura", "Praia", "Yoga"]
+  },
+  {
+    "id": 18,
+    "nome": "Daniel Pereira",
+    "foto": "https://i.pravatar.cc/150?img=21",
+    "cargo": "Especialista em Cloud Computing",
+    "cidade": "Goiânia",
+    "estado": "GO",
+    "area": "Tecnologia",
+    "tecnologias": ["AWS", "Azure", "GCP", "Terraform", "Kubernetes", "Docker"],
+    "experiencias": [
+      {
+        "empresa": "Cloud Services",
+        "cargo": "Especialista em Cloud Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Arquitetura cloud, migração para nuvem, otimização de custos"
+      },
+      {
+        "empresa": "Infrastructure Cloud",
+        "cargo": "Cloud Engineer",
+        "periodo": "2019 - 2021",
+        "descricao": "Gestão de infraestrutura cloud, automação, monitoramento"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFG",
+        "curso": "Engenharia de Computação",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Visão arquitetural", "Resolução de problemas", "Otimização", "Comunicação técnica"],
+    "hobbies": ["Cloud computing", "Leitura técnica", "Tênis", "Tecnologia"]
+  },
+  {
+    "id": 19,
+    "nome": "Isabela Costa",
+    "foto": "https://i.pravatar.cc/150?img=22",
+    "cargo": "Gerente de Comunicação",
+    "cidade": "Vitória",
+    "estado": "ES",
+    "area": "Marketing",
+    "tecnologias": ["Hootsuite", "Buffer", "Canva", "Adobe Premiere", "WordPress", "Mailchimp"],
+    "experiencias": [
+      {
+        "empresa": "Comunicação Digital",
+        "cargo": "Gerente de Comunicação",
+        "periodo": "2020 - Presente",
+        "descricao": "Gestão de comunicação corporativa, mídias sociais, relações públicas"
+      },
+      {
+        "empresa": "Agency Communications",
+        "cargo": "Analista de Comunicação",
+        "periodo": "2018 - 2020",
+        "descricao": "Criação de conteúdo, gestão de redes sociais, assessoria de imprensa"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFES",
+        "curso": "Comunicação Social",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Comunicação", "Criatividade", "Relacionamento", "Organização"],
+    "hobbies": ["Redes sociais", "Fotografia", "Praia", "Cultura local"]
+  },
+  {
+    "id": 20,
+    "nome": "Marcos Antônio Silva",
+    "foto": "https://i.pravatar.cc/150?img=23",
+    "cargo": "Business Analyst",
+    "cidade": "João Pessoa",
+    "estado": "PB",
+    "area": "Produto",
+    "tecnologias": ["SQL", "Power BI", "Excel", "Confluence", "Jira", "Tableau"],
+    "experiencias": [
+      {
+        "empresa": "Business Intelligence",
+        "cargo": "Business Analyst Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Análise de negócios, definição de requisitos, análise de dados"
+      },
+      {
+        "empresa": "Consulting Analytics",
+        "cargo": "Business Analyst",
+        "periodo": "2019 - 2021",
+        "descricao": "Análise de processos de negócio, documentação, mapeamento de requisitos"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFPB",
+        "curso": "Administração",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Análise", "Comunicação", "Negociação", "Visão estratégica"],
+    "hobbies": ["Análise de negócios", "Leitura", "Vôlei", "Música"]
+  },
+  {
+    "id": 21,
+    "nome": "Renata Torres Souza",
+    "foto": "https://i.pravatar.cc/150?img=24",
+    "cargo": "Engenheira de Software",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Tecnologia",
+    "tecnologias": ["JavaScript", "TypeScript", "Vue.js", "Node.js", "PostgreSQL", "Redis"],
+    "experiencias": [
+      {
+        "empresa": "WebTech Solutions",
+        "cargo": "Engenheira de Software Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Desenvolvimento de aplicações web modernas, arquitetura de APIs REST"
+      },
+      {
+        "empresa": "Digital Agency",
+        "cargo": "Desenvolvedora Frontend",
+        "periodo": "2018 - 2020",
+        "descricao": "Criação de interfaces responsivas e otimização de performance"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "FATEC",
+        "curso": "Análise e Desenvolvimento de Sistemas",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Trabalho em equipe", "Proatividade", "Comunicação", "Resolução de problemas"],
+    "hobbies": ["Leitura", "Música", "Dança", "Viagens"]
+  },
+  {
+    "id": 22,
+    "nome": "Bruno Almeida Ferreira",
+    "foto": "https://i.pravatar.cc/150?img=25",
+    "cargo": "Designer Gráfico",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Design",
+    "tecnologias": ["Photoshop", "Illustrator", "InDesign", "After Effects", "Premiere Pro", "Canva"],
+    "experiencias": [
+      {
+        "empresa": "Creative Studio SP",
+        "cargo": "Designer Gráfico Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Criação de identidades visuais, materiais gráficos, motion graphics"
+      },
+      {
+        "empresa": "Design Agency",
+        "cargo": "Designer Gráfico",
+        "periodo": "2019 - 2021",
+        "descricao": "Desenvolvimento de peças publicitárias e comunicação visual"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "Belas Artes",
+        "curso": "Design Gráfico",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Criatividade", "Atenção aos detalhes", "Gestão de tempo", "Versatilidade"],
+    "hobbies": ["Arte urbana", "Fotografia", "Exposições", "Skateboarding"]
+  },
+  {
+    "id": 23,
+    "nome": "Carolina Martins Lima",
+    "foto": "https://i.pravatar.cc/150?img=26",
+    "cargo": "Especialista em E-commerce",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Marketing",
+    "tecnologias": ["Shopify", "Magento", "WooCommerce", "Google Analytics", "Facebook Pixel", "Hotjar"],
+    "experiencias": [
+      {
+        "empresa": "E-commerce Solutions",
+        "cargo": "Especialista em E-commerce",
+        "periodo": "2020 - Presente",
+        "descricao": "Gestão de plataformas e-commerce, otimização de conversão, análise de vendas"
+      },
+      {
+        "empresa": "Online Store",
+        "cargo": "Analista de E-commerce",
+        "periodo": "2018 - 2020",
+        "descricao": "Gestão de catálogos, campanhas online, atendimento ao cliente"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFRJ",
+        "curso": "Administração",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Foco em resultados", "Análise de dados", "Comunicação", "Adaptabilidade"],
+    "hobbies": ["Compras online", "Blogging", "Praia", "Gastronomia"]
+  },
+  {
+    "id": 24,
+    "nome": "Vinicius Santos Rocha",
+    "foto": "https://i.pravatar.cc/150?img=27",
+    "cargo": "Desenvolvedor Backend",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "area": "Tecnologia",
+    "tecnologias": ["Java", "Spring", "PostgreSQL", "Redis", "RabbitMQ", "Docker"],
+    "experiencias": [
+      {
+        "empresa": "Backend Solutions",
+        "cargo": "Desenvolvedor Backend Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Desenvolvimento de APIs robustas, microsserviços, integrações"
+      },
+      {
+        "empresa": "Tech Services",
+        "cargo": "Desenvolvedor Backend",
+        "periodo": "2019 - 2021",
+        "descricao": "Desenvolvimento de sistemas backend e banco de dados"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Ciência da Computação",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Pensamento lógico", "Trabalho em equipe", "Atenção aos detalhes", "Persistência"],
+    "hobbies": ["Programação", "Games", "Futebol", "Cerveja artesanal"]
+  },
+  {
+    "id": 25,
+    "nome": "Amanda Ferreira Costa",
+    "foto": "https://i.pravatar.cc/150?img=29",
+    "cargo": "Analista de Dados",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Dados",
+    "tecnologias": ["Python", "Pandas", "SQL", "Tableau", "Excel", "Google Data Studio"],
+    "experiencias": [
+      {
+        "empresa": "Data Analytics Pro",
+        "cargo": "Analista de Dados Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Análise de dados de negócio, criação de relatórios executivos, dashboards"
+      },
+      {
+        "empresa": "Business Intelligence",
+        "cargo": "Analista de Dados Júnior",
+        "periodo": "2018 - 2020",
+        "descricao": "Extração e análise de dados, suporte a decisões estratégicas"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "USP",
+        "curso": "Administração",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Análise crítica", "Comunicação de dados", "Organização", "Proatividade"],
+    "hobbies": ["Data visualization", "Leitura", "Yoga", "Culinária"]
+  },
+  {
+    "id": 26,
+    "nome": "Rodrigo Pereira Lima",
+    "foto": "https://i.pravatar.cc/150?img=30",
+    "cargo": "Product Owner",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Produto",
+    "tecnologias": ["Jira", "Confluence", "Figma", "Notion", "Miro", "Airtable"],
+    "experiencias": [
+      {
+        "empresa": "Product Innovations",
+        "cargo": "Product Owner Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Gestão de backlog, definição de stories, validação de funcionalidades"
+      },
+      {
+        "empresa": "Tech Products",
+        "cargo": "Product Owner",
+        "periodo": "2019 - 2021",
+        "descricao": "Priorização de features, documentação de requisitos, testes de aceite"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "PUC-Rio",
+        "curso": "Engenharia de Produção",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Visão de produto", "Comunicação", "Negociação", "Empatia"],
+    "hobbies": ["Produtos digitais", "Leitura", "Natação", "Filmes"]
+  },
+  {
+    "id": 27,
+    "nome": "Julia Almeida Silva",
+    "foto": "https://i.pravatar.cc/150?img=31",
+    "cargo": "UI Designer",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "area": "Design",
+    "tecnologias": ["Figma", "Sketch", "Adobe XD", "Photoshop", "Illustrator", "InVision"],
+    "experiencias": [
+      {
+        "empresa": "UI Design Studio",
+        "cargo": "UI Designer Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Design de interfaces, criação de design systems, prototipagem"
+      },
+      {
+        "empresa": "Digital Design",
+        "cargo": "UI Designer",
+        "periodo": "2018 - 2020",
+        "descricao": "Design de telas para aplicativos e websites"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Design",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Criatividade", "Atenção aos detalhes", "Trabalho colaborativo", "Adaptabilidade"],
+    "hobbies": ["Design de interfaces", "Fotografia", "Arte", "Café"]
+  },
+  {
+    "id": 28,
+    "nome": "Gustavo Henrique Moraes",
+    "foto": "https://i.pravatar.cc/150?img=33",
+    "cargo": "Desenvolvedor Full Stack",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "area": "Tecnologia",
+    "tecnologias": ["React", "Node.js", "MongoDB", "Express", "TypeScript", "AWS"],
+    "experiencias": [
+      {
+        "empresa": "FullStack Solutions",
+        "cargo": "Desenvolvedor Full Stack Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Desenvolvimento completo de aplicações web, frontend e backend"
+      },
+      {
+        "empresa": "Web Development",
+        "cargo": "Desenvolvedor Full Stack",
+        "periodo": "2019 - 2021",
+        "descricao": "Criação de sistemas web completos e APIs REST"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UTFPR",
+        "curso": "Engenharia de Software",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Versatilidade", "Rapidez de aprendizado", "Proatividade", "Comunicação técnica"],
+    "hobbies": ["Desenvolvimento", "Tecnologia", "Rock", "Trilhas"]
+  },
+  {
+    "id": 29,
+    "nome": "Leticia Souza Araujo",
+    "foto": "https://i.pravatar.cc/150?img=34",
+    "cargo": "Especialista em Growth Marketing",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Marketing",
+    "tecnologias": ["Google Ads", "Facebook Ads", "HubSpot", "Mixpanel", "Optimizely", "Segment"],
+    "experiencias": [
+      {
+        "empresa": "Growth Hacking Lab",
+        "cargo": "Especialista em Growth Marketing",
+        "periodo": "2020 - Presente",
+        "descricao": "Estratégias de growth hacking, otimização de conversão, testes A/B"
+      },
+      {
+        "empresa": "Marketing Growth",
+        "cargo": "Analista de Growth",
+        "periodo": "2018 - 2020",
+        "descricao": "Campanhas de aquisição, análise de funil, otimização de conversões"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "ESPM",
+        "curso": "Marketing",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Pensamento analítico", "Criatividade", "Orientação a resultados", "Experimentation"],
+    "hobbies": ["Marketing digital", "Leitura de negócios", "Yoga", "Viagens"]
+  },
+  {
+    "id": 30,
+    "nome": "Eduardo Costa Barbosa",
+    "foto": "https://i.pravatar.cc/150?img=35",
+    "cargo": "Analista de Dados",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Dados",
+    "tecnologias": ["SQL", "Python", "R", "Power BI", "Looker", "BigQuery"],
+    "experiencias": [
+      {
+        "empresa": "Data Corp",
+        "cargo": "Analista de Dados Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Análise de dados corporativos, modelagem de dados, relatórios executivos"
+      },
+      {
+        "empresa": "Analytics Solutions",
+        "cargo": "Analista de Dados",
+        "periodo": "2019 - 2021",
+        "descricao": "Processamento de dados, criação de dashboards, análises estatísticas"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFRJ",
+        "curso": "Estatística",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Raciocínio lógico", "Comunicação de dados", "Atenção aos detalhes", "Curiosidade"],
+    "hobbies": ["Análise de dados", "Xadrez", "Livros técnicos", "Futebol"]
+  },
+  {
+    "id": 31,
+    "nome": "Isabella Almeida Rocha",
+    "foto": "https://i.pravatar.cc/150?img=46",
+    "cargo": "Desenvolvedora Frontend",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Tecnologia",
+    "tecnologias": ["React", "TypeScript", "Next.js", "Tailwind CSS", "GraphQL", "Jest"],
+    "experiencias": [
+      {
+        "empresa": "WebTech Solutions",
+        "cargo": "Desenvolvedora Frontend Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Desenvolvimento de interfaces web modernas, otimização de performance, testes"
+      },
+      {
+        "empresa": "Digital Agency",
+        "cargo": "Desenvolvedora Frontend",
+        "periodo": "2018 - 2020",
+        "descricao": "Criação de interfaces responsivas e otimização de performance"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "USP - Universidade de São Paulo",
+        "curso": "Ciência da Computação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Atenção aos detalhes", "Trabalho em equipe", "Proatividade", "Comunicação"],
+    "hobbies": ["Desenvolvimento pessoal", "Yoga", "Leitura", "Viagens"]
+  },
+  {
+    "id": 32,
+    "nome": "André Costa Mendes",
+    "foto": "https://i.pravatar.cc/150?img=48",
+    "cargo": "Product Owner",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Produto",
+    "tecnologias": ["Jira", "Confluence", "Figma", "Notion", "Miro", "Mixpanel"],
+    "experiencias": [
+      {
+        "empresa": "Product Innovations",
+        "cargo": "Product Owner Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Gestão de backlog, definição de stories, validação de funcionalidades"
+      },
+      {
+        "empresa": "Tech Products",
+        "cargo": "Product Owner",
+        "periodo": "2019 - 2021",
+        "descricao": "Priorização de features, documentação de requisitos, testes de aceite"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "PUC-Rio",
+        "curso": "Engenharia de Produção",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Visão de produto", "Comunicação", "Negociação", "Empatia"],
+    "hobbies": ["Produtos digitais", "Leitura", "Futebol", "Podcasts de negócios"]
+  },
+  {
+    "id": 33,
+    "nome": "Carolina Silva Ferreira",
+    "foto": "https://i.pravatar.cc/150?img=49",
+    "cargo": "Analista de Marketing Digital",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "area": "Marketing",
+    "tecnologias": ["Google Analytics", "Facebook Ads", "SEO", "HubSpot", "Mailchimp", "Canva"],
+    "experiencias": [
+      {
+        "empresa": "Marketing Solutions",
+        "cargo": "Analista de Marketing Digital",
+        "periodo": "2020 - Presente",
+        "descricao": "Estratégia de marketing digital, gestão de campanhas, análise de resultados"
+      },
+      {
+        "empresa": "E-commerce Plus",
+        "cargo": "Analista de Marketing",
+        "periodo": "2018 - 2020",
+        "descricao": "Gestão de mídias sociais e campanhas de performance"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Publicidade e Propaganda",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Estratégia", "Analítica", "Comunicação", "Gestão de projetos"],
+    "hobbies": ["Blogging", "Culinária", "Fotografia", "Dança"]
+  },
+  {
+    "id": 34,
+    "nome": "Marcelo Santos Lima",
+    "foto": "https://i.pravatar.cc/150?img=50",
+    "cargo": "Desenvolvedor Backend",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "area": "Tecnologia",
+    "tecnologias": ["Java", "Spring Boot", "PostgreSQL", "Redis", "RabbitMQ", "Docker"],
+    "experiencias": [
+      {
+        "empresa": "Backend Solutions",
+        "cargo": "Desenvolvedor Backend Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Desenvolvimento de APIs robustas, microsserviços, integrações"
+      },
+      {
+        "empresa": "CloudTech",
+        "cargo": "Desenvolvedor Backend",
+        "periodo": "2019 - 2021",
+        "descricao": "Desenvolvimento de APIs e sistemas backend"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFPR",
+        "curso": "Ciência da Computação",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Pensamento lógico", "Trabalho em equipe", "Atenção aos detalhes", "Persistência"],
+    "hobbies": ["Programação", "Games", "Cerveja artesanal", "Futebol"]
+  },
+  {
+    "id": 35,
+    "nome": "Patricia Rodrigues Alves",
+    "foto": "https://i.pravatar.cc/150?img=51",
+    "cargo": "UI/UX Designer",
+    "cidade": "Porto Alegre",
+    "estado": "RS",
+    "area": "Design",
+    "tecnologias": ["Figma", "Sketch", "Adobe XD", "Photoshop", "Illustrator", "InVision"],
+    "experiencias": [
+      {
+        "empresa": "UI Design Studio",
+        "cargo": "UI/UX Designer Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Design de interfaces, experiência do usuário, testes de usabilidade"
+      },
+      {
+        "empresa": "Design Agency",
+        "cargo": "UI Designer",
+        "periodo": "2018 - 2020",
+        "descricao": "Criação de interfaces visuais para web e mobile"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFRGS",
+        "curso": "Design Digital",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Criatividade", "Empatia", "Atenção aos detalhes", "Colaboração"],
+    "hobbies": ["Design de interfaces", "Fotografia", "Arte", "Café"]
+  },
+  {
+    "id": 36,
+    "nome": "Ricardo Barbosa Souza",
+    "foto": "https://i.pravatar.cc/150?img=52",
+    "cargo": "Cientista de Dados",
+    "cidade": "Florianópolis",
+    "estado": "SC",
+    "area": "Dados",
+    "tecnologias": ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "Pandas", "Jupyter"],
+    "experiencias": [
+      {
+        "empresa": "AI Solutions",
+        "cargo": "Cientista de Dados Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Desenvolvimento de modelos de machine learning, análise preditiva"
+      },
+      {
+        "empresa": "Data Science Lab",
+        "cargo": "Cientista de Dados",
+        "periodo": "2019 - 2021",
+        "descricao": "Análise de dados, modelagem estatística, machine learning"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFSC",
+        "curso": "Estatística",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Pensamento analítico", "Curiosidade", "Resolução de problemas", "Comunicação de dados"],
+    "hobbies": ["Machine learning pessoal", "Kaggle", "Livros técnicos", "Surf"]
+  },
+  {
+    "id": 37,
+    "nome": "Fernanda Torres Costa",
+    "foto": "https://i.pravatar.cc/150?img=53",
+    "cargo": "Scrum Master",
+    "cidade": "Brasília",
+    "estado": "DF",
+    "area": "Produto",
+    "tecnologias": ["Jira", "Confluence", "Miro", "Trello", "Slack", "Azure DevOps"],
+    "experiencias": [
+      {
+        "empresa": "Agile Consulting",
+        "cargo": "Scrum Master Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Facilitação de cerimônias agile, coaching de equipes, melhoria contínua"
+      },
+      {
+        "empresa": "Tech Corp",
+        "cargo": "Scrum Master",
+        "periodo": "2019 - 2021",
+        "descricao": "Gestão de equipes ágeis, remoção de impedimentos, métricas"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UnB",
+        "curso": "Administração",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Facilitação", "Comunicação", "Liderança servidora", "Resolução de conflitos"],
+    "hobbies": ["Agile", "Leitura de gestão", "Tênis", "Podcasts"]
+  },
+  {
+    "id": 38,
+    "nome": "Leonardo Almeida Pereira",
+    "foto": "https://i.pravatar.cc/150?img=54",
+    "cargo": "Engenheiro de Dados",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Dados",
+    "tecnologias": ["Apache Spark", "Kafka", "Hadoop", "SQL", "Python", "AWS Glue"],
+    "experiencias": [
+      {
+        "empresa": "DataFlow Solutions",
+        "cargo": "Engenheiro de Dados Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Construção e manutenção de pipelines de dados, arquitetura de dados"
+      },
+      {
+        "empresa": "BigData Corp",
+        "cargo": "Analista de Dados",
+        "periodo": "2018 - 2020",
+        "descricao": "Extração, transformação e carga de dados (ETL)"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "USP",
+        "curso": "Engenharia da Computação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Resolução de problemas", "Organização", "Pensamento sistêmico", "Comunicação técnica"],
+    "hobbies": ["Programação", "Música", "Culinária", "Esportes"]
+  },
+  {
+    "id": 39,
+    "nome": "Vanessa Lima Rocha",
+    "foto": "https://i.pravatar.cc/150?img=55",
+    "cargo": "Especialista em E-commerce",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Marketing",
+    "tecnologias": ["Shopify", "Magento", "WooCommerce", "Google Analytics", "Facebook Pixel", "Hotjar"],
+    "experiencias": [
+      {
+        "empresa": "E-commerce Solutions",
+        "cargo": "Especialista em E-commerce",
+        "periodo": "2020 - Presente",
+        "descricao": "Gestão de plataformas e-commerce, otimização de conversão, análise de vendas"
+      },
+      {
+        "empresa": "Online Store",
+        "cargo": "Analista de E-commerce",
+        "periodo": "2018 - 2020",
+        "descricao": "Gestão de catálogos, campanhas online, atendimento ao cliente"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFRJ",
+        "curso": "Administração",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Foco em resultados", "Análise de dados", "Comunicação", "Adaptabilidade"],
+    "hobbies": ["Compras online", "Blogging", "Praia", "Gastronomia"]
+  },
+  {
+    "id": 40,
+    "nome": "Rafael Henrique Martins",
+    "foto": "https://i.pravatar.cc/150?img=56",
+    "cargo": "DevOps Engineer",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "area": "Tecnologia",
+    "tecnologias": ["Jenkins", "GitLab CI", "Ansible", "Terraform", "Prometheus", "Grafana"],
+    "experiencias": [
+      {
+        "empresa": "CloudOps Solutions",
+        "cargo": "DevOps Engineer Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Automação de pipelines CI/CD, infraestrutura como código, monitoramento"
+      },
+      {
+        "empresa": "Tech Infrastructure",
+        "cargo": "DevOps Engineer",
+        "periodo": "2019 - 2021",
+        "descricao": "Gestão de infraestrutura cloud, automação de deployments"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Engenharia de Computação",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Automação", "Resolução de problemas", "Trabalho em equipe", "Comunicação técnica"],
+    "hobbies": ["Automação doméstica", "Tecnologia", "Café", "Tênis"]
+  },
+  {
+    "id": 41,
+    "nome": "Thiago Rodrigues Lima",
+    "foto": "https://i.pravatar.cc/150?img=57",
+    "cargo": "Desenvolvedor Mobile",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Tecnologia",
+    "tecnologias": ["React Native", "Flutter", "Swift", "Kotlin", "Firebase", "GraphQL"],
+    "experiencias": [
+      {
+        "empresa": "MobileFirst",
+        "cargo": "Desenvolvedor Mobile Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Desenvolvimento de apps nativos e híbridos, arquitetura mobile"
+      },
+      {
+        "empresa": "App Solutions",
+        "cargo": "Desenvolvedor Mobile",
+        "periodo": "2018 - 2020",
+        "descricao": "Desenvolvimento de aplicativos iOS e Android"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "FATEC",
+        "curso": "Análise e Desenvolvimento de Sistemas",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Resolução de problemas", "Adaptabilidade", "Atenção ao UX", "Trabalho colaborativo"],
+    "hobbies": ["Desenvolvimento mobile", "Games", "Música", "Viagens"]
+  },
+  {
+    "id": 42,
+    "nome": "Cristina Oliveira Martins",
+    "foto": "https://i.pravatar.cc/150?img=58",
+    "cargo": "Designer de Produto",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Design",
+    "tecnologias": ["Figma", "Adobe XD", "Sketch", "InVision", "Principle", "After Effects"],
+    "experiencias": [
+      {
+        "empresa": "DesignStudio Pro",
+        "cargo": "Designer de Produto Sênior",
+        "periodo": "2019 - Presente",
+        "descricao": "Design de produtos digitais, pesquisa de usuário, prototipagem"
+      },
+      {
+        "empresa": "Agencia Digital",
+        "cargo": "UI/UX Designer",
+        "periodo": "2017 - 2019",
+        "descricao": "Criação de interfaces para web e mobile"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "PUC-Rio",
+        "curso": "Design Gráfico",
+        "ano": "2017"
+      }
+    ],
+    "softSkills": ["Criatividade", "Empatia", "Visão estratégica", "Comunicação visual"],
+    "hobbies": ["Arte digital", "Cinema", "Praia", "Ciclismo"]
+  },
+  {
+    "id": 43,
+    "nome": "Gabriel Henrique Barbosa",
+    "foto": "https://i.pravatar.cc/150?img=59",
+    "cargo": "Analista de Dados",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "area": "Dados",
+    "tecnologias": ["Python", "SQL", "Tableau", "Power BI", "R", "Spark"],
+    "experiencias": [
+      {
+        "empresa": "Data Insights",
+        "cargo": "Analista de Dados Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Análise de grandes volumes de dados, criação de dashboards, insights estratégicos"
+      },
+      {
+        "empresa": "Consultoria Analytics",
+        "cargo": "Analista Júnior",
+        "periodo": "2018 - 2020",
+        "descricao": "Análise de dados e relatórios para clientes"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Estatística",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Pensamento analítico", "Atenção aos detalhes", "Comunicação de dados", "Curiosidade"],
+    "hobbies": ["Data science pessoal", "Corrida", "Xadrez", "Livros de ficção científica"]
+  },
+  {
+    "id": 44,
+    "nome": "Larissa Ferreira Costa",
+    "foto": "https://i.pravatar.cc/150?img=60",
+    "cargo": "Arquiteta de Soluções",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "area": "Tecnologia",
+    "tecnologias": ["Java", "Spring Boot", "Microservices", "MongoDB", "Kafka", "Azure"],
+    "experiencias": [
+      {
+        "empresa": "CloudTech",
+        "cargo": "Arquiteta de Soluções",
+        "periodo": "2019 - Presente",
+        "descricao": "Arquitetura de sistemas distribuídos, migração para cloud, consultoria técnica"
+      },
+      {
+        "empresa": "Software House",
+        "cargo": "Desenvolvedora Backend",
+        "periodo": "2016 - 2019",
+        "descricao": "Desenvolvimento de APIs e sistemas backend"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFPR",
+        "curso": "Engenharia de Software",
+        "ano": "2016"
+      }
+    ],
+    "softSkills": ["Visão arquitetural", "Resolução de problemas complexos", "Mentoria", "Comunicação técnica"],
+    "hobbies": ["Leitura técnica", "Fotografia", "Hiking", "Café especial"]
+  },
+  {
+    "id": 45,
+    "nome": "Roberto Alves Santos",
+    "foto": "https://i.pravatar.cc/150?img=61",
+    "cargo": "Product Manager",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Produto",
+    "tecnologias": ["Jira", "Confluence", "Figma", "Mixpanel", "Amplitude", "SQL"],
+    "experiencias": [
+      {
+        "empresa": "ProductTech",
+        "cargo": "Product Manager",
+        "periodo": "2021 - Presente",
+        "descricao": "Gestão de produto, roadmap, análise de métricas, trabalho com equipes multidisciplinares"
+      },
+      {
+        "empresa": "StartupGrowth",
+        "cargo": "Product Owner",
+        "periodo": "2019 - 2021",
+        "descricao": "Definição de features, priorização de backlog, validação de hipóteses"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "USP",
+        "curso": "Administração",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Visão de produto", "Stakeholder management", "Data-driven", "Empatia com usuários"],
+    "hobbies": ["Produtos digitais", "Tênis", "Podcasts de negócios", "Gastronomia"]
+  },
+  {
+    "id": 46,
+    "nome": "Camila Almeida Souza",
+    "foto": "https://i.pravatar.cc/150?img=62",
+    "cargo": "Especialista em Segurança da Informação",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Segurança",
+    "tecnologias": ["Kali Linux", "Wireshark", "Burp Suite", "OWASP", "SIEM", "Python"],
+    "experiencias": [
+      {
+        "empresa": "SecureNet",
+        "cargo": "Especialista em Segurança",
+        "periodo": "2019 - Presente",
+        "descricao": "Análise de vulnerabilidades, testes de penetração, auditoria de segurança"
+      },
+      {
+        "empresa": "CyberDefense",
+        "cargo": "Analista de Segurança",
+        "periodo": "2017 - 2019",
+        "descricao": "Monitoramento de ameaças, resposta a incidentes"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "PUC-Rio",
+        "curso": "Ciência da Computação",
+        "ano": "2017"
+      }
+    ],
+    "softSkills": ["Pensamento crítico", "Ética", "Comunicação técnica", "Análise de riscos"],
+    "hobbies": ["CTF competitions", "Hacking ético", "Leitura de segurança", "Vôlei de praia"]
+  },
+  {
+    "id": 47,
+    "nome": "Felipe Henrique Rocha",
+    "foto": "https://i.pravatar.cc/150?img=63",
+    "cargo": "Gerente de Recursos Humanos",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "area": "RH",
+    "tecnologias": ["Workday", "LinkedIn Recruiter", "SAP HR", "Slack", "Trello", "Zoom"],
+    "experiencias": [
+      {
+        "empresa": "PeopleFirst",
+        "cargo": "Gerente de RH",
+        "periodo": "2020 - Presente",
+        "descricao": "Gestão de pessoas, recrutamento, desenvolvimento organizacional"
+      },
+      {
+        "empresa": "HR Solutions",
+        "cargo": "Analista de RH",
+        "periodo": "2018 - 2020",
+        "descricao": "Recrutamento e seleção, onboarding, relacionamento com colaboradores"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Psicologia",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Liderança", "Empatia", "Comunicação", "Gestão de pessoas"],
+    "hobbies": ["Yoga", "Praia", "Leitura de psicologia", "Voluntariado"]
+  },
+  {
+    "id": 48,
+    "nome": "Tatiana Silva Mendes",
+    "foto": "https://i.pravatar.cc/150?img=64",
+    "cargo": "Consultor de Inovação",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "area": "Inovação",
+    "tecnologias": ["Design Thinking", "Lean Startup", "Agile", "Miro", "Notion", "Power BI"],
+    "experiencias": [
+      {
+        "empresa": "Innovation Lab",
+        "cargo": "Consultor de Inovação",
+        "periodo": "2021 - Presente",
+        "descricao": "Consultoria em inovação, design thinking, transformação digital"
+      },
+      {
+        "empresa": "Strategy Consulting",
+        "cargo": "Consultor Júnior",
+        "periodo": "2019 - 2021",
+        "descricao": "Projetos de consultoria estratégica e inovação"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UTFPR",
+        "curso": "Engenharia de Produção",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Pensamento criativo", "Visão estratégica", "Facilitação", "Negociação"],
+    "hobbies": ["Inovação", "Trilhas", "Palestras", "Gastronomia"]
+  },
+  {
+    "id": 49,
+    "nome": "Paulo Ricardo Lima",
+    "foto": "https://i.pravatar.cc/150?img=65",
+    "cargo": "Analista de Marketing Digital",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Marketing",
+    "tecnologias": ["Google Analytics", "Facebook Ads", "SEO", "HubSpot", "Mailchimp", "Canva"],
+    "experiencias": [
+      {
+        "empresa": "Marketing Solutions",
+        "cargo": "Analista de Marketing Digital",
+        "periodo": "2020 - Presente",
+        "descricao": "Estratégia de marketing digital, gestão de campanhas, análise de resultados"
+      },
+      {
+        "empresa": "E-commerce Plus",
+        "cargo": "Analista de Marketing",
+        "periodo": "2018 - 2020",
+        "descricao": "Gestão de mídias sociais e campanhas de performance"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "ESPM",
+        "curso": "Publicidade e Propaganda",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Estratégia", "Analítica", "Comunicação", "Gestão de projetos"],
+    "hobbies": ["Blogging", "Podcasts", "Culinária", "Dança"]
+  },
+  {
+    "id": 50,
+    "nome": "Sabrina Costa Alves",
+    "foto": "https://i.pravatar.cc/150?img=66",
+    "cargo": "QA Engineer",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Tecnologia",
+    "tecnologias": ["Selenium", "Cypress", "Jest", "Postman", "Jira", "TestRail"],
+    "experiencias": [
+      {
+        "empresa": "Quality Assurance Pro",
+        "cargo": "QA Engineer Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Automação de testes, testes de API, garantia de qualidade"
+      },
+      {
+        "empresa": "Test Solutions",
+        "cargo": "Analista de QA",
+        "periodo": "2018 - 2020",
+        "descricao": "Testes manuais e automatizados, documentação de casos de teste"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFRJ",
+        "curso": "Ciência da Computação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Atenção aos detalhes", "Pensamento crítico", "Organização", "Comunicação"],
+    "hobbies": ["Testes de aplicativos", "Yoga", "Praia", "Leitura"]
+  },
+  {
+    "id": 51,
+    "nome": "Henrique Alves Rocha",
+    "foto": "https://i.pravatar.cc/150?img=67",
+    "cargo": "Desenvolvedor Full Stack",
+    "cidade": "Porto Alegre",
+    "estado": "RS",
+    "area": "Tecnologia",
+    "tecnologias": ["React", "Node.js", "MongoDB", "Express", "TypeScript", "AWS"],
+    "experiencias": [
+      {
+        "empresa": "FullStack Solutions",
+        "cargo": "Desenvolvedor Full Stack Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Desenvolvimento completo de aplicações web, frontend e backend"
+      },
+      {
+        "empresa": "Web Development",
+        "cargo": "Desenvolvedor Full Stack",
+        "periodo": "2019 - 2021",
+        "descricao": "Criação de sistemas web completos e APIs REST"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFRGS",
+        "curso": "Engenharia de Software",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Versatilidade", "Rapidez de aprendizado", "Proatividade", "Comunicação técnica"],
+    "hobbies": ["Desenvolvimento", "Trilhas", "Tecnologia", "Rock"]
+  },
+  {
+    "id": 52,
+    "nome": "Luciana Barbosa Silva",
+    "foto": "https://i.pravatar.cc/150?img=68",
+    "cargo": "Especialista em Growth Marketing",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Marketing",
+    "tecnologias": ["Google Ads", "Facebook Ads", "HubSpot", "Mixpanel", "Optimizely", "Segment"],
+    "experiencias": [
+      {
+        "empresa": "Growth Hacking Lab",
+        "cargo": "Especialista em Growth Marketing",
+        "periodo": "2020 - Presente",
+        "descricao": "Estratégias de growth hacking, otimização de conversão, testes A/B"
+      },
+      {
+        "empresa": "Marketing Growth",
+        "cargo": "Analista de Growth",
+        "periodo": "2018 - 2020",
+        "descricao": "Campanhas de aquisição, análise de funil, otimização de conversões"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "USP",
+        "curso": "Marketing",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Pensamento analítico", "Criatividade", "Orientação a resultados", "Experimentation"],
+    "hobbies": ["Marketing digital", "Viagens", "Leitura de negócios", "Yoga"]
+  },
+  {
+    "id": 53,
+    "nome": "Ricardo Henrique Lima",
+    "foto": "https://i.pravatar.cc/150?img=69",
+    "cargo": "Arquiteto de Dados",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "area": "Dados",
+    "tecnologias": ["AWS Redshift", "Snowflake", "Databricks", "SQL", "Python", "Data Modeling"],
+    "experiencias": [
+      {
+        "empresa": "Data Architecture Co.",
+        "cargo": "Arquiteto de Dados Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Design e implementação de arquiteturas de dados escaláveis, data lakes"
+      },
+      {
+        "empresa": "Big Data Solutions",
+        "cargo": "Engenheiro de Dados",
+        "periodo": "2018 - 2020",
+        "descricao": "Construção de pipelines ETL, otimização de bancos de dados"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Engenharia da Computação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Visão sistêmica", "Resolução de problemas complexos", "Comunicação técnica", "Liderança"],
+    "hobbies": ["Data science", "Ciclismo", "Xadrez", "Livros"]
+  },
+  {
+    "id": 54,
+    "nome": "Beatriz Martins Rocha",
+    "foto": "https://i.pravatar.cc/150?img=70",
+    "cargo": "Gerente de Projetos de TI",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Gestão",
+    "tecnologias": ["PMBOK", "Scrum", "Kanban", "Jira", "Microsoft Project", "ServiceNow"],
+    "experiencias": [
+      {
+        "empresa": "IT Project Management",
+        "cargo": "Gerente de Projetos Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Gestão de projetos de TI, liderança de equipes multidisciplinares, stakeholder management"
+      },
+      {
+        "empresa": "Tech Solutions",
+        "cargo": "Coordenadora de Projetos",
+        "periodo": "2019 - 2021",
+        "descricao": "Planejamento e execução de projetos de software, gestão de riscos"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "PUC-Rio",
+        "curso": "Gestão de Projetos",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Liderança", "Organização", "Comunicação", "Negociação"],
+    "hobbies": ["Leitura", "Filmes", "Viagens", "Culinária"]
+  },
+  {
+    "id": 55,
+    "nome": "Fabio Almeida Costa",
+    "foto": "https://i.pravatar.cc/150?img=71",
+    "cargo": "Especialista em Cibersegurança",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "area": "Segurança",
+    "tecnologias": ["ISO 27001", "NIST", "GDPR", "Pentesting", "SIEM", "Firewalls"],
+    "experiencias": [
+      {
+        "empresa": "CyberSecure",
+        "cargo": "Especialista em Cibersegurança Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Auditorias de segurança, gestão de riscos, conformidade regulatória"
+      },
+      {
+        "empresa": "InfoSec Consulting",
+        "cargo": "Analista de Segurança",
+        "periodo": "2018 - 2020",
+        "descricao": "Análise de vulnerabilidades, resposta a incidentes, monitoramento"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UTFPR",
+        "curso": "Sistemas de Informação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Pensamento crítico", "Ética", "Atenção aos detalhes", "Resolução de problemas"],
+    "hobbies": ["Segurança da informação", "Caminhada", "Jogos de estratégia", "Leitura"]
+  },
+  {
+    "id": 56,
+    "nome": "Larissa Almeida Rocha",
+    "foto": "https://i.pravatar.cc/150?img=72",
+    "cargo": "Desenvolvedora Frontend",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Tecnologia",
+    "tecnologias": ["Vue.js", "Nuxt.js", "Tailwind CSS", "JavaScript", "HTML", "CSS"],
+    "experiencias": [
+      {
+        "empresa": "Frontend Masters",
+        "cargo": "Desenvolvedora Frontend Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Desenvolvimento de interfaces de usuário, otimização de performance, UX/UI"
+      },
+      {
+        "empresa": "Web Creators",
+        "cargo": "Desenvolvedora Frontend",
+        "periodo": "2019 - 2021",
+        "descricao": "Criação de componentes reutilizáveis, integração com APIs"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "FATEC",
+        "curso": "Design Digital",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Criatividade", "Atenção aos detalhes", "Colaboração", "Proatividade"],
+    "hobbies": ["Design", "Séries", "Fotografia", "Música"]
+  },
+  {
+    "id": 57,
+    "nome": "Marcos Ricardo Silva",
+    "foto": "https://i.pravatar.cc/150?img=73",
+    "cargo": "Analista de Suporte de TI",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "area": "Suporte",
+    "tecnologias": ["Windows", "Linux", "Active Directory", "Redes", "Hardware", "Service Desk"],
+    "experiencias": [
+      {
+        "empresa": "IT Support Pro",
+        "cargo": "Analista de Suporte Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Suporte técnico a usuários, resolução de incidentes, gestão de infraestrutura"
+      },
+      {
+        "empresa": "Help Desk Solutions",
+        "cargo": "Técnico de Suporte",
+        "periodo": "2018 - 2020",
+        "descricao": "Atendimento de chamados, manutenção de equipamentos, instalação de software"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFMG",
+        "curso": "Técnico em Redes de Computadores",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Paciência", "Comunicação", "Resolução de problemas", "Empatia"],
+    "hobbies": ["Tecnologia", "Filmes", "Jogos", "Caminhada"]
+  },
+  {
+    "id": 58,
+    "nome": "Juliana Almeida Rocha",
+    "foto": "https://i.pravatar.cc/150?img=74",
+    "cargo": "Especialista em Conteúdo Digital",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "area": "Marketing",
+    "tecnologias": ["WordPress", "SEO", "Copywriting", "Google Analytics", "Mailchimp", "Canva"],
+    "experiencias": [
+      {
+        "empresa": "Content Creators",
+        "cargo": "Especialista de Conteúdo Sênior",
+        "periodo": "2021 - Presente",
+        "descricao": "Criação de estratégias de conteúdo, produção de artigos, gestão de blog"
+      },
+      {
+        "empresa": "Digital Content Agency",
+        "cargo": "Redatora Web",
+        "periodo": "2019 - 2021",
+        "descricao": "Criação de textos para websites, blogs e redes sociais"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UFRJ",
+        "curso": "Jornalismo",
+        "ano": "2019"
+      }
+    ],
+    "softSkills": ["Criatividade", "Escrita", "Organização", "Comunicação"],
+    "hobbies": ["Leitura", "Praia", "Escrita criativa", "Culinária"]
+  },
+  {
+    "id": 59,
+    "nome": "Diego Henrique Santos",
+    "foto": "https://i.pravatar.cc/150?img=75",
+    "cargo": "Engenheiro de Machine Learning",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "area": "Inteligência Artificial",
+    "tecnologias": ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "Spark MLlib", "Docker"],
+    "experiencias": [
+      {
+        "empresa": "AI Research Lab",
+        "cargo": "Engenheiro de ML Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Pesquisa e desenvolvimento de modelos de ML, implantação em produção"
+      },
+      {
+        "empresa": "Data Science Innovations",
+        "cargo": "Cientista de Dados",
+        "periodo": "2018 - 2020",
+        "descricao": "Análise de dados, prototipagem de algoritmos de ML"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "USP",
+        "curso": "Engenharia da Computação",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Pensamento analítico", "Resolução de problemas", "Aprendizado contínuo", "Comunicação técnica"],
+    "hobbies": ["Robótica", "Caminhada", "Leitura de ficção científica", "Jogos de tabuleiro"]
+  },
+  {
+    "id": 60,
+    "nome": "Adriana Lima Costa",
+    "foto": "https://i.pravatar.cc/150?img=76",
+    "cargo": "UI Designer",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "area": "Design",
+    "tecnologias": ["Figma", "Sketch", "Adobe XD", "Photoshop", "Illustrator", "InVision"],
+    "experiencias": [
+      {
+        "empresa": "UI Design Studio",
+        "cargo": "UI Designer Sênior",
+        "periodo": "2020 - Presente",
+        "descricao": "Design de interfaces, criação de design systems, prototipagem"
+      },
+      {
+        "empresa": "Digital Design",
+        "cargo": "UI Designer",
+        "periodo": "2018 - 2020",
+        "descricao": "Design de telas para aplicativos e websites"
+      }
+    ],
+    "formacao": [
+      {
+        "instituicao": "UTFPR",
+        "curso": "Design",
+        "ano": "2018"
+      }
+    ],
+    "softSkills": ["Criatividade", "Atenção aos detalhes", "Trabalho colaborativo", "Adaptabilidade"],
+    "hobbies": ["Design de interfaces", "Café", "Fotografia", "Arte"]
+  }
+]
